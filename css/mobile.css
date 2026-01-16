@@ -1,0 +1,282 @@
+/* Mobile Navigation */
+.mobile-menu {
+    display: none;
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 80%;
+    height: 100vh;
+    background: #1f2937;
+    padding: 2rem;
+    box-shadow: -2px 0 10px rgba(0,0,0,0.3);
+    transition: right 0.3s ease-in-out;
+    z-index: 1000;
+    color: white;
+}
+
+.mobile-menu.active {
+    right: 0;
+}
+
+.mobile-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.mobile-menu ul li {
+    margin-bottom: 1rem;
+}
+
+.mobile-menu ul li a {
+    color: #e5e7eb;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 0.5rem 0;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+.mobile-menu ul li a:hover {
+    color: #6366f1;
+}
+
+.mobile-menu-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    color: #e5e7eb;
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+
+/* Mobile Search */
+.mobile-search {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background: #1f2937;
+    color: white;
+}
+
+.mobile-search.active {
+    display: block;
+}
+
+.mobile-search input {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #374151;
+    border-radius: 0.5rem;
+    background: #374151;
+    color: white;
+}
+
+/* Mobile Footer */
+.mobile-footer {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    /* Mobile Menu Button */
+    .mobile-menu-button {
+        display: block;
+        cursor: pointer;
+        padding: 0.5rem;
+    }
+
+    .mobile-menu-button span {
+        display: block;
+        width: 25px;
+        height: 3px;
+        background: white;
+        margin: 5px 0;
+        transition: 0.3s;
+    }
+
+    /* Hide desktop menu */
+    .desktop-menu {
+        display: none !important;
+    }
+
+    /* Mobile Footer */
+    .mobile-footer {
+        display: block;
+    }
+
+    .mobile-footer .footer-section {
+        margin-bottom: 2rem;
+    }
+
+    .mobile-footer .footer-section:last-child {
+        margin-bottom: 0;
+    }
+
+    /* Card Components */
+    .feature-card {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Pricing Cards */
+    .pricing-card {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Blog Posts */
+    .blog-post {
+        margin-bottom: 1.5rem;
+    }
+
+    /* Contact Form */
+    .contact-form .form-group {
+        width: 100%;
+        margin-bottom: 1rem;
+    }
+
+    /* Hero Section */
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 400px;
+        margin: 2rem auto;
+    }
+
+    /* Stats Section */
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+}
+}
+
+/* Mobile Hero Section */
+.hero-section {
+    padding: 2rem 1rem;
+}
+
+.hero-section h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+.hero-section p {
+    font-size: 1rem;
+}
+
+/* Mobile Features Grid */
+.features-grid {
+    grid-template-columns: 1fr;
+}
+
+/* Mobile Pricing Cards */
+.pricing-card {
+    margin-bottom: 2rem;
+}
+
+/* Mobile Blog Posts */
+.blog-post {
+    margin-bottom: 1.5rem;
+}
+
+/* Mobile Footer */
+.footer-grid {
+    grid-template-columns: 1fr;
+}
+
+.footer-grid div {
+    margin-bottom: 2rem;
+}
+
+/* Mobile Button Groups */
+.button-group {
+    flex-direction: column;
+}
+
+.button-group button {
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+/* Mobile Form Elements */
+.form-group {
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+/* Dark Mode Adjustments */
+@media (prefers-color-scheme: dark) {
+    .mobile-menu {
+        background: #1f2937;
+    }
+    
+    .mobile-menu ul li a {
+        color: #f3f4f6;
+    }
+    
+    .mobile-search {
+        background: #1f2937;
+    }
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+    .mobile-menu {
+        display: block;
+    }
+    
+    .mobile-search {
+        display: block;
+    }
+    
+    .hidden {
+        display: none;
+    }
+    
+    .sm\:ml-6 {
+        margin-left: 0;
+    }
+    
+    .sm\:flex {
+        display: none;
+    }
+    
+    .sm\:space-x-8 {
+        margin-left: 0;
+    }
+    
+    .sm\:text-sm {
+        font-size: 1rem;
+    }
+    
+    .sm\:text-lg {
+        font-size: 1.1rem;
+    }
+    
+    .sm\:text-xl {
+        font-size: 1.25rem;
+    }
+    
+    .sm\:px-6 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .sm\:px-8 {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    
+    .sm\:text-center {
+        text-align: left;
+    }
+    
+    .sm\:justify-center {
+        justify-content: flex-start;
+    }
+}

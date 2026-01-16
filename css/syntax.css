@@ -1,0 +1,75 @@
+/* Syntax highlighting styles */
+.code-block {
+    font-family: 'Anonymous Pro', monospace;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    overflow-x: auto;
+}
+
+.code-block .token.comment,
+.code-block .token.prolog,
+.code-block .token.doctype,
+.code-block .token.cdata {
+    color: #6a737d;
+}
+
+.code-block .token.punctuation {
+    color: #576675;
+}
+
+.code-block .token.property,
+.code-block .token.tag,
+.code-block .token.constant,
+.code-block .token.symbol,
+.code-block .token.deleted {
+    color: #d73a49;
+}
+
+.code-block .token.boolean,
+.code-block .token.number {
+    color: #d8562a;
+}
+
+.code-block .token.selector,
+.code-block .token.attr-name,
+.code-block .token.string,
+.code-block .token.char,
+.code-block .token.builtin,
+.code-block .token.inserted {
+    color: #22863a;
+}
+
+.code-block .token.operator,
+.code-block .token.entity,
+.code-block .token.url,
+.code-block .language-css .token.string,
+.code-block .style .token.string {
+    color: #6f42c1;
+}
+
+.code-block .token.atrule,
+.code-block .token.attr-value,
+.code-block .token.keyword {
+    color: #c768dd;
+}
+
+.code-block .token.function {
+    color: #7057ff;
+}
+
+.code-block .token.regex,
+.code-block .token.important,
+.code-block .token.variable {
+    color: #e36209;
+}
+
+.code-block .token.important,
+.code-block .token.bold {
+    font-weight: bold;
+}
+
+.code-block .token.italic {
+    font-style: italic;
+}
